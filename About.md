@@ -1,0 +1,5 @@
+The idea of the project is to create an online platform to serve as a wholesale marketplace for recyclables. Apart from the availability of already selected raw materials, such as plastic, glass, paper and others, the thing that distinguishes our service is the Modular Architecture of the application. 
+
+The platform serves as a common source for buying and selling materials, with the "modules" themselves actually being the various commodities, which change both the look and logic of the final product. Potential buyers are also presented with detailed information about the product itself - quantity, quality and previous use of their desired raw material.
+
+The intended audience of the project includes large companies that want to replace their used raw materials with recyclable ones. According to a survey by Nielsen, one of the companies that gathered information on the shift in the green market, 66% of their customers are willing to pay more for a product that is recyclable and part of the circular economy.
